@@ -1,0 +1,35 @@
+com.example.autosender.app-cardview-1.0.0-0 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0079d63e8d28f7c813b3d01aefdfe250\transformed\cardview-1.0.0\res
+com.example.autosender.app-jetified-profileinstaller-1.3.0-1 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\res
+com.example.autosender.app-jetified-emoji2-views-helper-1.2.0-2 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\154f92cd06681754e4a974e389cd5b70\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.autosender.app-jetified-core-ktx-1.12.0-3 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\1e89916c964e0172cf0dd397aa7d68fa\transformed\jetified-core-ktx-1.12.0\res
+com.example.autosender.app-core-1.12.0-4 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\30c76f2e04837f1889bdcd58d93a2ecf\transformed\core-1.12.0\res
+com.example.autosender.app-constraintlayout-2.1.4-5 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\31003cfc949636793e9cc7c126cb79d4\transformed\constraintlayout-2.1.4\res
+com.example.autosender.app-jetified-zxing-android-embedded-4.3.0-6 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\res
+com.example.autosender.app-recyclerview-1.1.0-7 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\82caba5952ee2ee49f42a7e691b22555\transformed\recyclerview-1.1.0\res
+com.example.autosender.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-8 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\8e68f10926e0fd778307ac2c35370cda\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\res
+com.example.autosender.app-jetified-activity-1.8.0-9 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\8fc044df07a992aaeb5466662ec799ce\transformed\jetified-activity-1.8.0\res
+com.example.autosender.app-fragment-1.3.6-10 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\9115b73a7054418658ace2611dd68d76\transformed\fragment-1.3.6\res
+com.example.autosender.app-lifecycle-runtime-2.6.1-11 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\926af99eeb002de013468da8650e82d4\transformed\lifecycle-runtime-2.6.1\res
+com.example.autosender.app-transition-1.2.0-12 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\9af5b6dc3cb9e43315e9bb0f724d7343\transformed\transition-1.2.0\res
+com.example.autosender.app-coordinatorlayout-1.1.0-13 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\9c5be31051e588380aab68d21483c830\transformed\coordinatorlayout-1.1.0\res
+com.example.autosender.app-drawerlayout-1.1.1-14 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\9e815a6019a5e78e6255f5b638cc8452\transformed\drawerlayout-1.1.1\res
+com.example.autosender.app-lifecycle-livedata-2.6.1-15 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\b53d427a00369f70307324b89afbaba4\transformed\lifecycle-livedata-2.6.1\res
+com.example.autosender.app-jetified-startup-runtime-1.1.1-16 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\c017ccd4a3b324410a26b1e5372dcfcf\transformed\jetified-startup-runtime-1.1.1\res
+com.example.autosender.app-jetified-savedstate-1.2.1-17 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\c4bc4ea49ed57caa9a0fda829d776421\transformed\jetified-savedstate-1.2.1\res
+com.example.autosender.app-lifecycle-viewmodel-2.6.1-18 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\c93caed75c02bbd64e726fccf1cc644c\transformed\lifecycle-viewmodel-2.6.1\res
+com.example.autosender.app-core-runtime-2.2.0-19 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\c9bc2e60f0cf232df36704de55a339f2\transformed\core-runtime-2.2.0\res
+com.example.autosender.app-appcompat-1.6.1-20 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\cab79fd141ef1950fe8d43c52078bf96\transformed\appcompat-1.6.1\res
+com.example.autosender.app-material-1.11.0-21 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\cf11f8e6a2c89e6f5f4fab1e84209555\transformed\material-1.11.0\res
+com.example.autosender.app-lifecycle-livedata-core-2.6.1-22 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\d9609f376ea5693013f4bd5b057f7486\transformed\lifecycle-livedata-core-2.6.1\res
+com.example.autosender.app-jetified-viewpager2-1.0.0-23 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\deb2c57032013255188f4708d99604e8\transformed\jetified-viewpager2-1.0.0\res
+com.example.autosender.app-jetified-lifecycle-process-2.6.1-24 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\e4db7e1b0754af42923e0b55ecb03a62\transformed\jetified-lifecycle-process-2.6.1\res
+com.example.autosender.app-jetified-emoji2-1.2.0-25 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\ea50f34bbf227a59cf6c0b1a0b62dc22\transformed\jetified-emoji2-1.2.0\res
+com.example.autosender.app-jetified-annotation-experimental-1.3.0-26 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\ee4377ba5c18edea9d15e60fec2faa1d\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.autosender.app-jetified-appcompat-resources-1.6.1-27 C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\f61993ba1bc9a1d53fc9c5038135c849\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.autosender.app-pngs-28 D:\app de envio foto\app\build\generated\res\pngs\debug
+com.example.autosender.app-resValues-29 D:\app de envio foto\app\build\generated\res\resValues\debug
+com.example.autosender.app-packageDebugResources-30 D:\app de envio foto\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.autosender.app-packageDebugResources-31 D:\app de envio foto\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.autosender.app-debug-32 D:\app de envio foto\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.autosender.app-debug-33 D:\app de envio foto\app\src\debug\res
+com.example.autosender.app-main-34 D:\app de envio foto\app\src\main\res

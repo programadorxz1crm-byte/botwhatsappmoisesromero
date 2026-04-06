@@ -1,0 +1,237 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.autosender"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\app de envio foto\app\src\main\AndroidManifest.xml:5:5-67
+11-->D:\app de envio foto\app\src\main\AndroidManifest.xml:5:22-64
+12
+13    <queries>
+13-->D:\app de envio foto\app\src\main\AndroidManifest.xml:7:5-9:15
+14        <package android:name="tkstudio.autoresponderforwa" />
+14-->D:\app de envio foto\app\src\main\AndroidManifest.xml:8:9-63
+14-->D:\app de envio foto\app\src\main\AndroidManifest.xml:8:18-60
+15    </queries>
+16
+17    <permission
+17-->[androidx.core:core:1.12.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\30c76f2e04837f1889bdcd58d93a2ecf\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+18        android:name="com.example.autosender.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.12.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\30c76f2e04837f1889bdcd58d93a2ecf\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.12.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\30c76f2e04837f1889bdcd58d93a2ecf\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.example.autosender.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.12.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\30c76f2e04837f1889bdcd58d93a2ecf\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.12.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\30c76f2e04837f1889bdcd58d93a2ecf\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+22    <uses-permission android:name="android.permission.CAMERA" /> <!-- Don't require camera, as this requires a rear camera. This allows it to work on the Nexus 7 -->
+22-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
+22-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:22:22-62
+23    <uses-feature
+23-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+24        android:name="android.hardware.camera"
+24-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:26:9-47
+25        android:required="false" />
+25-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:27:9-33
+26    <uses-feature
+26-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+27        android:name="android.hardware.camera.front"
+27-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+28        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
+28-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+29    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
+30    <uses-feature
+30-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+31        android:name="android.hardware.camera.autofocus"
+31-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:34:9-57
+32        android:required="false" />
+32-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:35:9-33
+33    <uses-feature
+33-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+34        android:name="android.hardware.camera.flash"
+34-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+35        android:required="false" />
+35-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+36    <uses-feature
+36-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+37        android:name="android.hardware.screen.landscape"
+37-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+38        android:required="false" />
+38-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+39    <uses-feature
+39-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+40        android:name="android.hardware.wifi"
+40-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+41        android:required="false" />
+41-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+42
+43    <application
+43-->D:\app de envio foto\app\src\main\AndroidManifest.xml:11:5-54:19
+44        android:allowBackup="true"
+44-->D:\app de envio foto\app\src\main\AndroidManifest.xml:12:9-35
+45        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+45-->[androidx.core:core:1.12.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\30c76f2e04837f1889bdcd58d93a2ecf\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+46        android:dataExtractionRules="@xml/data_extraction_rules"
+46-->D:\app de envio foto\app\src\main\AndroidManifest.xml:13:9-65
+47        android:debuggable="true"
+48        android:extractNativeLibs="false"
+49        android:fullBackupContent="@xml/backup_rules"
+49-->D:\app de envio foto\app\src\main\AndroidManifest.xml:14:9-54
+50        android:icon="@mipmap/ic_launcher"
+50-->D:\app de envio foto\app\src\main\AndroidManifest.xml:15:9-43
+51        android:label="@string/app_name"
+51-->D:\app de envio foto\app\src\main\AndroidManifest.xml:16:9-41
+52        android:roundIcon="@mipmap/ic_launcher_round"
+52-->D:\app de envio foto\app\src\main\AndroidManifest.xml:17:9-54
+53        android:supportsRtl="true"
+53-->D:\app de envio foto\app\src\main\AndroidManifest.xml:18:9-35
+54        android:theme="@style/Theme.AutoSender" >
+54-->D:\app de envio foto\app\src\main\AndroidManifest.xml:19:9-48
+55        <activity
+55-->D:\app de envio foto\app\src\main\AndroidManifest.xml:21:9-29:20
+56            android:name="com.example.autosender.MainActivity"
+56-->D:\app de envio foto\app\src\main\AndroidManifest.xml:22:13-41
+57            android:exported="true" >
+57-->D:\app de envio foto\app\src\main\AndroidManifest.xml:23:13-36
+58            <intent-filter>
+58-->D:\app de envio foto\app\src\main\AndroidManifest.xml:24:13-28:29
+59                <action android:name="android.intent.action.MAIN" />
+59-->D:\app de envio foto\app\src\main\AndroidManifest.xml:25:17-69
+59-->D:\app de envio foto\app\src\main\AndroidManifest.xml:25:25-66
+60
+61                <category android:name="android.intent.category.LAUNCHER" />
+61-->D:\app de envio foto\app\src\main\AndroidManifest.xml:27:17-77
+61-->D:\app de envio foto\app\src\main\AndroidManifest.xml:27:27-74
+62            </intent-filter>
+63        </activity>
+64
+65        <service
+65-->D:\app de envio foto\app\src\main\AndroidManifest.xml:31:9-42:19
+66            android:name="com.example.autosender.WhatsappAccessibilityService"
+66-->D:\app de envio foto\app\src\main\AndroidManifest.xml:32:13-57
+67            android:exported="false"
+67-->D:\app de envio foto\app\src\main\AndroidManifest.xml:33:13-37
+68            android:label="Servicio de Auto Envío"
+68-->D:\app de envio foto\app\src\main\AndroidManifest.xml:34:13-51
+69            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+69-->D:\app de envio foto\app\src\main\AndroidManifest.xml:35:13-79
+70            <intent-filter>
+70-->D:\app de envio foto\app\src\main\AndroidManifest.xml:36:13-38:29
+71                <action android:name="android.accessibilityservice.AccessibilityService" />
+71-->D:\app de envio foto\app\src\main\AndroidManifest.xml:37:17-92
+71-->D:\app de envio foto\app\src\main\AndroidManifest.xml:37:25-89
+72            </intent-filter>
+73
+74            <meta-data
+74-->D:\app de envio foto\app\src\main\AndroidManifest.xml:39:13-41:72
+75                android:name="android.accessibilityservice"
+75-->D:\app de envio foto\app\src\main\AndroidManifest.xml:40:17-60
+76                android:resource="@xml/accessibility_service_config" />
+76-->D:\app de envio foto\app\src\main\AndroidManifest.xml:41:17-69
+77        </service>
+78        <service
+78-->D:\app de envio foto\app\src\main\AndroidManifest.xml:44:9-52:19
+79            android:name="com.example.autosender.NotificationListener"
+79-->D:\app de envio foto\app\src\main\AndroidManifest.xml:45:13-49
+80            android:exported="false"
+80-->D:\app de envio foto\app\src\main\AndroidManifest.xml:46:13-37
+81            android:label="Servicio de Notificaciones (AutoSender)"
+81-->D:\app de envio foto\app\src\main\AndroidManifest.xml:47:13-68
+82            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+82-->D:\app de envio foto\app\src\main\AndroidManifest.xml:48:13-87
+83            <intent-filter>
+83-->D:\app de envio foto\app\src\main\AndroidManifest.xml:49:13-51:29
+84                <action android:name="android.service.notification.NotificationListenerService" />
+84-->D:\app de envio foto\app\src\main\AndroidManifest.xml:50:17-99
+84-->D:\app de envio foto\app\src\main\AndroidManifest.xml:50:25-96
+85            </intent-filter>
+86        </service>
+87
+88        <provider
+88-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\ea50f34bbf227a59cf6c0b1a0b62dc22\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+89            android:name="androidx.startup.InitializationProvider"
+89-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\ea50f34bbf227a59cf6c0b1a0b62dc22\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+90            android:authorities="com.example.autosender.androidx-startup"
+90-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\ea50f34bbf227a59cf6c0b1a0b62dc22\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+91            android:exported="false" >
+91-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\ea50f34bbf227a59cf6c0b1a0b62dc22\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+92            <meta-data
+92-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\ea50f34bbf227a59cf6c0b1a0b62dc22\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+93-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\ea50f34bbf227a59cf6c0b1a0b62dc22\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+94                android:value="androidx.startup" />
+94-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\ea50f34bbf227a59cf6c0b1a0b62dc22\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+95            <meta-data
+95-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\e4db7e1b0754af42923e0b55ecb03a62\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+96-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\e4db7e1b0754af42923e0b55ecb03a62\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+97                android:value="androidx.startup" />
+97-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\e4db7e1b0754af42923e0b55ecb03a62\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+98            <meta-data
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+99                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+100                android:value="androidx.startup" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+101        </provider>
+102
+103        <receiver
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+104            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+105            android:directBootAware="false"
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+106            android:enabled="true"
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+107            android:exported="true"
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+108            android:permission="android.permission.DUMP" >
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+110                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+113                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+114            </intent-filter>
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+116                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+117            </intent-filter>
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+119                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\0798df5eafadb6202b8730860279cb67\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+120            </intent-filter>
+121        </receiver>
+122
+123        <activity
+123-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+124            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+124-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+125            android:clearTaskOnLaunch="true"
+125-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+126            android:screenOrientation="sensorLandscape"
+126-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+127            android:stateNotNeeded="true"
+127-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+128            android:theme="@style/zxing_CaptureTheme"
+128-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+129            android:windowSoftInputMode="stateAlwaysHidden" />
+129-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\Moises\scoop\apps\gradle\current\.gradle\caches\9.4.1\transforms\5b9e2f837bc3c119b7e1a7bafaac297c\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+130    </application>
+131
+132</manifest>

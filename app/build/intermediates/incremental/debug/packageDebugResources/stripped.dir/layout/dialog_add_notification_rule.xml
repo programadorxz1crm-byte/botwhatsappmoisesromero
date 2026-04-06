@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Palabra Clave (ej: !factura)">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edit_text_rule_keyword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/button_rule_select_file"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Seleccionar Archivo" />
+
+    <TextView
+        android:id="@+id/text_view_rule_selected_file"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Ningún archivo seleccionado" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Enviar con:"/>
+
+    <RadioGroup
+        android:id="@+id/radio_group_rule_whatsapp_version"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/radio_rule_whatsapp_normal"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="WhatsApp" />
+
+        <RadioButton
+            android:id="@+id/radio_rule_whatsapp_business"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Business" />
+
+    </RadioGroup>
+
+    <RadioGroup
+        android:id="@+id/radio_group_rule_send_method"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/radio_rule_foreground"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Primer Plano (Simulado)" />
+
+        <RadioButton
+            android:id="@+id/radio_rule_background"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Segundo Plano (Automático)" />
+
+    </RadioGroup>
+
+</LinearLayout>

@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "C:\\Users\\Moises\\scoop\\apps\\gradle\\current\\.gradle\\daemon\\9.4.1\\com.example.autosender.app-mergeDebugResources-31:\\layout\\dialog_add_notification_rule.xml",
+        "source": "C:\\Users\\Moises\\scoop\\apps\\gradle\\current\\.gradle\\daemon\\9.4.1\\com.example.autosender.app-main-34:\\layout\\dialog_add_notification_rule.xml"
+    },
+    {
+        "merged": "C:\\Users\\Moises\\scoop\\apps\\gradle\\current\\.gradle\\daemon\\9.4.1\\com.example.autosender.app-mergeDebugResources-31:\\layout\\item_notification_rule.xml",
+        "source": "C:\\Users\\Moises\\scoop\\apps\\gradle\\current\\.gradle\\daemon\\9.4.1\\com.example.autosender.app-main-34:\\layout\\item_notification_rule.xml"
+    },
+    {
+        "merged": "C:\\Users\\Moises\\scoop\\apps\\gradle\\current\\.gradle\\daemon\\9.4.1\\com.example.autosender.app-mergeDebugResources-31:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Moises\\scoop\\apps\\gradle\\current\\.gradle\\daemon\\9.4.1\\com.example.autosender.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.autosender.app-mergeDebugResources-31:/layout/dialog_add_notification_rule.xml",
+        "source": "com.example.autosender.app-main-34:/layout/dialog_add_notification_rule.xml"
+    },
+    {
+        "merged": "C:\\Users\\Moises\\scoop\\apps\\gradle\\current\\.gradle\\daemon\\9.4.1\\com.example.autosender.app-mergeDebugResources-31:\\layout\\dialog_automation_center.xml",
+        "source": "C:\\Users\\Moises\\scoop\\apps\\gradle\\current\\.gradle\\daemon\\9.4.1\\com.example.autosender.app-main-34:\\layout\\dialog_automation_center.xml"
+    },
+    {
+        "merged": "C:\\Users\\Moises\\scoop\\apps\\gradle\\current\\.gradle\\daemon\\9.4.1\\com.example.autosender.app-mergeDebugResources-31:\\layout\\dialog_add_command.xml",
+        "source": "C:\\Users\\Moises\\scoop\\apps\\gradle\\current\\.gradle\\daemon\\9.4.1\\com.example.autosender.app-main-34:\\layout\\dialog_add_command.xml"
+    },
+    {
+        "merged": "com.example.autosender.app-mergeDebugResources-31:/layout/activity_main.xml",
+        "source": "com.example.autosender.app-main-34:/layout/activity_main.xml"
+    }
+]

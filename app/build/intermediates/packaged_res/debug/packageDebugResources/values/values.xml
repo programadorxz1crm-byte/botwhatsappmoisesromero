@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#00BFA5</color>
+    <color name="black">#FF000000</color>
+    <color name="primary">#00796B</color>
+    <color name="primary_dark">#004D40</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">AutoSender</string>
+    <style name="Base.Theme.AutoSender" parent="Theme.Material3.DayNight.NoActionBar">
+    
+    <item name="colorPrimary">@color/primary</item>
+    <item name="colorPrimaryDark">@color/primary_dark</item>
+    <item name="colorAccent">@color/accent</item>
+  </style>
+    <style name="Theme.AutoSender" parent="Base.Theme.AutoSender"/>
+</resources>

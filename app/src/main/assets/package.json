@@ -1,0 +1,16 @@
+
+{
+  "name": "autosender-backend",
+  "version": "1.0.0",
+  "description": "Backend for AutoSender App",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.5.0",
+    "pino": "^8.16.2"
+  }
+}
